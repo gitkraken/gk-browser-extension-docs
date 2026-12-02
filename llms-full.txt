@@ -1,0 +1,88 @@
+# GitKraken Browser Extension Documentation — Full Content
+
+Generated: 2026-12-02
+
+---
+
+## GitKraken Browser Extension
+
+URL: https://help.gitkraken.com/browser-extension/browser-extension-home/
+Description: Discover how to install and use the GitKraken Browser Extension to streamline pull request workflows in GitHub, GitLab, Bitbucket, and Azure DevOps.
+
+Last updated: June 2025
+
+The **GitKraken Browser Extension** connects your Git repositories on GitHub, GitLab, Bitbucket, or Azure DevOps with the GitKraken DevEx platform. It helps you track and manage pull requests with a unified view in Launchpad, simplifying what to work on next.
+
+***
+
+## Requirements
+
+* Google Chrome, Mozilla Firefox, or Microsoft Edge
+* [GitKraken Desktop](https://www.gitkraken.com/git-client/try-free) or [GitLens](https://www.gitkraken.com/gitlens/try-free) for Visual Studio Code
+
+***
+
+## How to add the extension
+
+To install the GitKraken Browser Extension:
+
+1. Go to your browser's extension store:
+   * [Add GitKraken to Chrome](https://chrome.google.com/webstore/detail/gitkraken/egmopflbpgdjmmkeabegohajillnebco)
+   * [Add GitKraken to Firefox](https://addons.mozilla.org/en-US/firefox/addon/gitkraken-browser-extension/)
+   * [Add GitKraken to Edge](https://microsoftedge.microsoft.com/addons/detail/gitkraken/eehliiniplilmbgcnghhaneefihofjnl)
+2. Select <kbd>Add to [Browser]</kbd> or <kbd>Get</kbd>.
+
+> **Note:** For Firefox, you must manually allow permissions for each Git service. Select the extension icon while on the service’s site, click the gear icon, then choose <kbd>Always Allow on {service}</kbd>.
+
+Allowing service permissions in Firefox
+
+***
+
+## Features
+
+### Code Suggest
+
+Code Suggest allows you to suggest and edit code across the entire project—not just changed lines—when reviewing pull requests in GitLens, GitKraken Desktop, or gitkraken.dev.
+
+You can:
+- Suggest code changes in open pull requests.
+- Review and accept suggestions in:
+  - [GitKraken Desktop](/gitkraken-desktop/pull-requests/#how-to-accept-or-reject-suggestions)
+  - [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#code-suggest)
+  - [gitkraken.dev](/gk-dev/gk-dev-home/#code-suggest)
+
+Suggest code edits across any part of the PR
+
+### Launchpad
+
+The Launchpad dashboard groups pull requests by status: Ready to Merge, Needs My Review, Draft, and more.
+
+You can:
+- Open the pull request on the hosting service by selecting the PR number.
+- Open the repo in GitKraken Desktop or GitLens by selecting the GitKraken logo.
+
+See pull requests grouped by workflow status
+
+### Open repositories, comparisons, and commits
+
+**Open with GitKraken**: Use GitHub's and GitLab’s Clone dropdowns to open the repository in GitKraken Desktop or GitLens.
+
+Open repositories directly in GitKraken or GitLens
+
+**Open Comparison in Visual Studio Code**: From a pull request view, select "Open Comparison in VS Code" for a seamless transition into GitLens.
+
+Open PR comparisons directly in VS Code
+
+**Open with GitKraken on commit pages**: Adds a button on commit pages of supported Git services.
+
+Quickly access commits using the extension
+
+### Opening in GitKraken Desktop
+
+Open repositories directly in GitKraken Desktop
+
+### Opening in GitLens
+
+Open repositories directly in GitLens
+
+---

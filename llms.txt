@@ -1,0 +1,5 @@
+# GitKraken Browser Extension Documentation
+
+## Home
+
+- [GitKraken Browser Extension](https://help.gitkraken.com/browser-extension/browser-extension-home/): Discover how to install and use the GitKraken Browser Extension to streamline pull request workflows in GitHub, GitLab, Bitbucket, and Azure DevOps.

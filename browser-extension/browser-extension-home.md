@@ -1,6 +1,8 @@
 ---
 title: GitKraken Browser Extension
-description: Discover how to install and use the GitKraken Browser Extension to streamline pull request workflows in GitHub, GitLab, Bitbucket, and Azure DevOps.
+description: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
+post_date: "2023-10-04 23:17:28"
+post_excerpt: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
 product: GitKraken Browser Extension
 feature: Browser Extension
 content_type: home
@@ -21,11 +23,12 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
 ---
 
 <kbd>Last updated: June 2025</kbd> 
 
-The **GitKraken Browser Extension** connects your Git repositories on GitHub, GitLab, Bitbucket, or Azure DevOps with the GitKraken DevEx platform. It helps you track and manage pull requests with a unified view in Launchpad, simplifying what to work on next.
+The **GitKraken Browser Extension** connects your Git repositories on GitHub, GitLab, Bitbucket, or Azure DevOps with GitKraken. It helps you track and manage pull requests with a unified view in Launchpad.
 
 ***
 
@@ -59,7 +62,7 @@ To install the GitKraken Browser Extension:
 
 ### Code Suggest
 
-Code Suggest allows you to suggest and edit code across the entire project—not just changed lines—when reviewing pull requests in GitLens, GitKraken Desktop, or gitkraken.dev.
+Code Suggest allows you to suggest and edit code across the entire project, not only the changed lines, when reviewing pull requests in GitLens, GitKraken Desktop, or GitKraken.dev.
 
 You can:
 - Suggest code changes in open pull requests.

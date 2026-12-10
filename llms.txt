@@ -1,0 +1,5 @@
+# GitKraken Browser Extension Documentation
+
+## Home
+
+- [GitKraken Browser Extension](https://help.gitkraken.com/browser-extension/browser-extension-home/): Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens.

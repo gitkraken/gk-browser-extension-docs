@@ -1,13 +1,34 @@
 ---
 title: GitKraken Browser Extension
-description: Discover how to install and use the GitKraken Browser Extension to streamline pull request workflows in GitHub, GitLab, Bitbucket, and Azure DevOps.
+description: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
+post_date: "2023-10-04 23:17:28"
+post_excerpt: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
+product: GitKraken Browser Extension
+feature: Browser Extension
+content_type: home
+audience: all
+plan_required: [all]
+os_support: [Chrome, Firefox, Edge]
+git_hosts: [github, gitlab, bitbucket, azure-devops]
+integrations: [github, gitlab, bitbucket, azure-devops]
+status: GA
+last_verified: 2025-06
+llms_include: true
+tags: [browser-extension, chrome, firefox, edge, launchpad, code-suggest, pull-requests]
 taxonomy:
     category: browser-extension
+custom_fields:
+    nav_category: "browser-extension-home"
+    nav_label: "GitKraken Browser Extension"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Install the GitKraken Browser Extension in Chrome, Firefox, or Edge to track pull requests in Launchpad and open repositories in GitKraken Desktop or GitLens."
 ---
 
 <kbd>Last updated: June 2025</kbd> 
 
-The **GitKraken Browser Extension** connects your Git repositories on GitHub, GitLab, Bitbucket, or Azure DevOps with the GitKraken DevEx platform. It helps you track and manage pull requests with a unified view in Launchpad, simplifying what to work on next.
+The **GitKraken Browser Extension** connects your Git repositories on GitHub, GitLab, Bitbucket, or Azure DevOps with GitKraken. It helps you track and manage pull requests with a unified view in Launchpad.
 
 ***
 
@@ -28,13 +49,12 @@ To install the GitKraken Browser Extension:
    * <a href="https://microsoftedge.microsoft.com/addons/detail/gitkraken/eehliiniplilmbgcnghhaneefihofjnl">Add GitKraken to Edge</a>
 2. Select <kbd>Add to [Browser]</kbd> or <kbd>Get</kbd>.
 
-<div class='callout callout--basic'>
-    <p>For Firefox, you must manually allow permissions for each Git service. Select the extension icon while on the service’s site, click the gear icon, then choose <kbd>Always Allow on {service}</kbd>.</p>
-    <figure>
-        <img src='/wp-content/uploads/be-firefox-allow.png' class='img-bordered help-center-img center'>
-        <figcaption style="color: #888; text-align: center;">Allowing service permissions in Firefox</figcaption>
-    </figure>
-</div>
+> **Note:** For Firefox, you must manually allow permissions for each Git service. Select the extension icon while on the service’s site, click the gear icon, then choose <kbd>Always Allow on {service}</kbd>.
+
+<figure>
+    <img src='/wp-content/uploads/be-firefox-allow.png' class='img-bordered help-center-img center'>
+    <figcaption style="color: #888; text-align: center;">Allowing service permissions in Firefox</figcaption>
+</figure>
 
 ***
 
@@ -42,13 +62,13 @@ To install the GitKraken Browser Extension:
 
 ### Code Suggest
 
-Code Suggest allows you to suggest and edit code across the entire project—not just changed lines—when reviewing pull requests in GitLens, GitKraken Desktop, or gitkraken.dev.
+Code Suggest allows you to suggest and edit code across the entire project, not only the changed lines, when reviewing pull requests in GitLens, GitKraken Desktop, or GitKraken.dev.
 
 You can:
 - Suggest code changes in open pull requests.
 - Review and accept suggestions in:
-  - [GitKraken Desktop](/gitkraken-client/pull-requests/#review-code-and-suggest-changes)
-  - [GitLens](gitlens/gitlens-features/#code-suggest-preview)
+  - [GitKraken Desktop](/gitkraken-desktop/pull-requests/#how-to-accept-or-reject-suggestions)
+  - [GitLens](/gitlens/gl-features-pull-requests-and-collaboration/#code-suggest)
   - [gitkraken.dev](/gk-dev/gk-dev-home/#code-suggest)
 
 <figure>

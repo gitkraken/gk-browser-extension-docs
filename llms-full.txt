@@ -1,6 +1,6 @@
 # GitKraken Browser Extension Documentation — Full Content
 
-Generated: 2026-12-04
+Generated: 2026-12-10
 
 ---
 
